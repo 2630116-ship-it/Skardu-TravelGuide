@@ -1,0 +1,42 @@
+/* Theme colours: #163b49 (deep mountain blue), #246b78 (lake teal), #edf4f3 (glacier mist) */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; font-size: 16px; /* px: base size */ line-height: 1.6; background: #edf4f3; color: #22343b; }
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; line-height: 1.2; }
+h1 { font-size: 2.7rem; /* rem: relative to root */ margin: 0 0 1rem; }
+h2 { font-size: 1.65rem; color: #163b49; margin-top: 1.5rem; }
+h3 { font-size: 1.25rem; color: #246b78; }
+header { background: #163b49; color: white; }
+.header-inner { max-width: 1120px; margin: 0 auto; padding: 18px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.brand { font-weight: bold; font-size: 1.2rem; margin: 0; }
+.brand span { color: #bde2df; font-weight: normal; }
+header nav { display: flex; gap: 10px; }
+header nav a { color: white; text-decoration: none; padding: .5em .75em; /* em: relative to text */ border-radius: 5px; }
+header nav a[aria-current="page"] { background: #246b78; }
+a { color: #246b78; } a:hover { color: #a35c24; } header nav a:hover { background: #e4f0ef; color: #163b49; }
+.wrapper { max-width: 1120px; margin: 0 auto; padding: 30px 24px; display: flex; gap: 24px; align-items: flex-start; }
+main { flex: 3; min-width: 0; background: white; padding: 26px; border-radius: 12px; }
+aside { flex: 1; min-width: 0; background: #f8fbfa; padding: 20px; border: 1px solid #d7e4e4; border-radius: 12px; }
+aside h2:first-child { margin-top: 0; } aside dt { font-weight: bold; color: #163b49; } aside dd { margin: 0 0 10px; }
+.eyebrow { letter-spacing: .12em; font-weight: bold; font-size: .75rem; color: #246b78; }
+img { max-width: 100%; /* %: relative to container */ height: auto; }
+#hero { width: 100%; border-radius: 10px; }
+figure { margin: 0; } figcaption, .small { font-size: .85rem; color: #52666d; }
+.card { padding: 16px; border: 1px solid #dbe5e5; border-radius: 10px; margin: 16px 0; box-shadow: 0 4px 12px rgba(22,59,73,.09); }
+.card img { width: 100%; border-radius: 6px; } .card h3 { margin: 12px 0 6px; } .card p { margin: 0; }
+details { border-bottom: 1px solid #d7e4e4; padding: 10px 0; } summary { cursor: pointer; font-weight: bold; }
+.table-wrap { overflow-x: auto; margin-bottom: 26px; } table { border-collapse: collapse; width: 100%; }
+caption { text-align: left; font-weight: bold; color: #163b49; padding: 12px 0; }
+th, td { border: 1px solid #ccd9dc; padding: 10px; text-align: left; } thead th { background: #163b49; color: white; } tbody th { color: #163b49; } tbody tr:nth-child(even) { background: #edf4f3; } tfoot { background: #cfe5e4; font-weight: bold; }
+.icon { width: 28px; vertical-align: middle; }
+fieldset { border: 1px solid #cddddd; border-radius: 10px; margin: 0 0 20px; padding: 18px; min-width: 0; } legend { font-weight: bold; color: #163b49; padding: 0 8px; }
+label, .field-title { display: block; font-weight: bold; margin: 12px 0 5px; }
+input, select, textarea { font: inherit; }
+input:not([type=radio]):not([type=checkbox]), select, textarea { width: 100%; padding: 10px; border: 1px solid #b4c9cb; border-radius: 6px; background: white; }
+input:focus, select:focus, textarea:focus { outline: 2px solid #246b78; border-color: #246b78; } input[type=range] { accent-color: #246b78; } .choices label, .agreement { font-weight: normal; }
+button { background: #246b78; color: white; border: 0; border-radius: 6px; padding: 11px 20px; font: inherit; cursor: pointer; } button:hover { background: #163b49; } button[type=reset] { background: #566b73; } button[type=reset]:hover { background: #314b55; }
+footer { background: #163b49; color: #edf4f3; text-align: center; padding: 22px; font-size: .85rem; } footer a { color: #bde2df; } footer a:hover { color: #fff; }
+@media (max-width: 700px) { .wrapper, .header-inner, header nav { flex-direction: column; } .wrapper { padding: 12px; } main, aside, header nav { width: 100%; } main { padding: 16px; } header nav a { display: block; text-align: center; } h1 { font-size: 2rem; } }
+/* Specificity proof: ID wins over class and element (1,0,0 > 0,1,0 > 0,0,1). */
+h1 { color: #8b4513; }
+.highlight { color: #246b78; }
+#page-title { color: #163b49; }
